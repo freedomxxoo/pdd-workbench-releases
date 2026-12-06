@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-06T10:42:24.673Z",
+  "count": 5,
+  "templates": [
+    {
+      "templateId": "template-20261203082518-8ed6b615",
+      "name": "A09",
+      "categoryPath": [
+        "住宅家具",
+        "桌子/案/台",
+        "电脑桌"
+      ],
+      "file": "template-20261203082518-8ed6b615.json",
+      "updatedAt": "2026-12-03T08:37:53.950Z"
+    },
+    {
+      "templateId": "tea-table-furniture",
+      "name": "C06",
+      "categoryPath": [
+        "住宅家具",
+        "几类",
+        "茶几"
+      ],
+      "file": "tea-table-furniture.json",
+      "updatedAt": "2026-12-03T05:38:01.987Z"
+    },
+    {
+      "templateId": "template-20261203081834-b6544517",
+      "name": "CJ木",
+      "categoryPath": [
+        "住宅家具",
+        "几类",
+        "茶几"
+      ],
+      "file": "template-20261203081834-b6544517.json",
+      "updatedAt": "2026-12-03T08:18:34.954Z"
+    },
+    {
+      "templateId": "template-20261203081702-55dc8464",
+      "name": "CU",
+      "categoryPath": [
+        "住宅家具",
+        "几类",
+        "茶几"
+      ],
+      "file": "template-20261203081702-55dc8464.json",
+      "updatedAt": "2026-12-03T08:17:02.125Z"
+    },
+    {
+      "templateId": "template-20261203044806-8cfa0575",
+      "name": "RXG",
+      "categoryPath": [
+        "住宅家具",
+        "柜类",
+        "鞋柜"
+      ],
+      "file": "template-20261203044806-8cfa0575.json",
+      "updatedAt": "2026-12-03T08:00:23.885Z"
+    }
+  ]
+}

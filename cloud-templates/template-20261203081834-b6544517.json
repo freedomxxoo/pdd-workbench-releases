@@ -1,0 +1,193 @@
+{
+  "templateId": "template-20261203081834-b6544517",
+  "name": "CJ木",
+  "categoryPath": [
+    "住宅家具",
+    "几类",
+    "茶几"
+  ],
+  "attributeDefinitions": [
+    {
+      "name": "品牌",
+      "type": "text",
+      "required": true,
+      "options": [],
+      "defaultValue": "无品牌/无注册商标"
+    },
+    {
+      "name": "重要主材质",
+      "type": "text",
+      "required": true,
+      "options": [],
+      "defaultValue": "人造板"
+    },
+    {
+      "name": "重要桌面材质",
+      "type": "text",
+      "required": true,
+      "options": [],
+      "defaultValue": "人造板"
+    },
+    {
+      "name": "重要桌面厚度",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": null
+    },
+    {
+      "name": "重要环保等级",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": null
+    },
+    {
+      "name": "附加功能",
+      "type": "text",
+      "required": true,
+      "options": [],
+      "defaultValue": "收纳储物"
+    },
+    {
+      "name": "桌面形状",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": null
+    },
+    {
+      "name": "重要油漆工艺",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": null
+    },
+    {
+      "name": "是否带移动滚轮",
+      "type": "text",
+      "required": true,
+      "options": [],
+      "defaultValue": "不带移动滚轮"
+    },
+    {
+      "name": "风格",
+      "type": "text",
+      "required": true,
+      "options": [],
+      "defaultValue": "简约现代"
+    },
+    {
+      "name": "重要材质种类",
+      "type": "text",
+      "required": true,
+      "options": [],
+      "defaultValue": "密度板/纤维板"
+    },
+    {
+      "name": "是否支持定制",
+      "type": "text",
+      "required": true,
+      "options": [],
+      "defaultValue": "不支持定制"
+    },
+    {
+      "name": "是否整装",
+      "type": "text",
+      "required": true,
+      "options": [],
+      "defaultValue": "组装"
+    },
+    {
+      "name": "适用场景",
+      "type": "text",
+      "required": true,
+      "options": [],
+      "defaultValue": "家用"
+    },
+    {
+      "name": "重要产地",
+      "type": "text",
+      "required": true,
+      "options": [],
+      "defaultValue": "中国大陆"
+    },
+    {
+      "name": "省份",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": null
+    },
+    {
+      "name": "桌腿材质",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": null
+    },
+    {
+      "name": "商品资质",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": null
+    }
+  ],
+  "attributes": {
+    "品牌": "无品牌/无注册商标",
+    "重要主材质": "人造板",
+    "重要桌面材质": "人造板",
+    "重要桌面厚度": null,
+    "重要环保等级": null,
+    "附加功能": "收纳储物",
+    "桌面形状": null,
+    "重要油漆工艺": null,
+    "是否带移动滚轮": "不带移动滚轮",
+    "风格": "简约现代",
+    "重要材质种类": "密度板/纤维板",
+    "是否支持定制": "不支持定制",
+    "是否整装": "组装",
+    "适用场景": "家用",
+    "重要产地": "中国大陆",
+    "省份": null,
+    "桌腿材质": null,
+    "商品资质": null
+  },
+  "specifications": [
+    {
+      "name": "型号",
+      "values": [
+        "100*48*41CM白大理石纹色一抽",
+        "120*60*41CM白大理石纹色一抽",
+        "140*60*41CM白大理石纹色一抽",
+        "100*48*41CM白大理石纹色一抽一柜",
+        "120*60*41CM白大理石纹色一抽一柜",
+        "140*60*41CM白大理石纹色一抽一柜"
+      ],
+      "imagesEnabled": false
+    },
+    {
+      "name": "款式",
+      "values": [
+        "没有玻璃面板",
+        "有玻璃面板"
+      ],
+      "imagesEnabled": false
+    }
+  ],
+  "shippingTemplate": "我的模板123",
+  "deliveryCommitment": "30天发货及揽收",
+  "services": {
+    "return7Days": true,
+    "fakeOnePayTen": false,
+    "goodsType": "普通商品",
+    "secondHand": "非二手",
+    "customized": "非定制"
+  },
+  "evidence": {
+    "categoryObserved": false,
+    "source": "github-cloud"
+  },
+  "updatedAt": "2026-12-03T08:18:34.954Z"
+}

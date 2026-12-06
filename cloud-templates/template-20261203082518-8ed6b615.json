@@ -1,0 +1,234 @@
+{
+  "templateId": "template-20261203082518-8ed6b615",
+  "name": "A09",
+  "categoryPath": [
+    "住宅家具",
+    "桌子/案/台",
+    "电脑桌"
+  ],
+  "attributeDefinitions": [
+    {
+      "name": "品牌",
+      "type": "text",
+      "required": true,
+      "options": [],
+      "defaultValue": "无品牌/无注册商标"
+    },
+    {
+      "name": "风格",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": null
+    },
+    {
+      "name": "重要主材质",
+      "type": "text",
+      "required": true,
+      "options": [],
+      "defaultValue": "人造板"
+    },
+    {
+      "name": "是否带抽屉",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": null
+    },
+    {
+      "name": "是否带书架",
+      "type": "text",
+      "required": true,
+      "options": [],
+      "defaultValue": "带书架"
+    },
+    {
+      "name": "是否带键盘架",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": null
+    },
+    {
+      "name": "是否可升降",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": null
+    },
+    {
+      "name": "是否支持定制",
+      "type": "text",
+      "required": true,
+      "options": [],
+      "defaultValue": "不支持定制"
+    },
+    {
+      "name": "重要桌面材质",
+      "type": "text",
+      "required": true,
+      "options": [],
+      "defaultValue": "人造板"
+    },
+    {
+      "name": "特点",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": null
+    },
+    {
+      "name": "重要环保等级",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": null
+    },
+    {
+      "name": "桌面形状",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": null
+    },
+    {
+      "name": "重要厚度",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": null
+    },
+    {
+      "name": "油漆工艺",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": null
+    },
+    {
+      "name": "是否整装",
+      "type": "text",
+      "required": true,
+      "options": [],
+      "defaultValue": "组装"
+    },
+    {
+      "name": "产地",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": "中国大陆"
+    },
+    {
+      "name": "成形工艺分类",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": null
+    },
+    {
+      "name": "适用场景",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": null
+    },
+    {
+      "name": "最大承重",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": null
+    },
+    {
+      "name": "型号",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": null
+    },
+    {
+      "name": "拓展接口类型",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": null
+    },
+    {
+      "name": "集成功能组件",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": null
+    },
+    {
+      "name": "桌腿管壁厚度",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": null
+    },
+    {
+      "name": "商品资质",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": null
+    },
+    {
+      "name": "材质种类",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": "中密度纤维板"
+    }
+  ],
+  "attributes": {
+    "品牌": "无品牌/无注册商标",
+    "风格": null,
+    "重要主材质": "人造板",
+    "是否带抽屉": null,
+    "是否带书架": "带书架",
+    "是否带键盘架": null,
+    "是否可升降": null,
+    "是否支持定制": "不支持定制",
+    "重要桌面材质": "人造板",
+    "特点": null,
+    "重要环保等级": null,
+    "桌面形状": null,
+    "重要厚度": null,
+    "油漆工艺": null,
+    "是否整装": "组装",
+    "产地": "中国大陆",
+    "成形工艺分类": null,
+    "适用场景": null,
+    "最大承重": null,
+    "型号": null,
+    "拓展接口类型": null,
+    "集成功能组件": null,
+    "桌腿管壁厚度": null,
+    "商品资质": null,
+    "材质种类": "中密度纤维板"
+  },
+  "specifications": [
+    {
+      "name": "型号",
+      "values": [],
+      "imagesEnabled": false
+    }
+  ],
+  "shippingTemplate": "我的模板123",
+  "deliveryCommitment": "30天发货及揽收",
+  "services": {
+    "return7Days": true,
+    "fakeOnePayTen": false,
+    "goodsType": "普通商品",
+    "secondHand": "非二手",
+    "customized": "非定制"
+  },
+  "evidence": {
+    "categoryObserved": true,
+    "source": "github-cloud"
+  },
+  "updatedAt": "2026-12-03T08:37:53.950Z"
+}

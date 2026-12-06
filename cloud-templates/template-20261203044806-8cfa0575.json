@@ -1,0 +1,178 @@
+{
+  "templateId": "template-20261203044806-8cfa0575",
+  "name": "RXG",
+  "categoryPath": [
+    "住宅家具",
+    "柜类",
+    "鞋柜"
+  ],
+  "attributeDefinitions": [
+    {
+      "name": "品牌",
+      "type": "text",
+      "required": true,
+      "options": [],
+      "defaultValue": "无品牌/无注册商标"
+    },
+    {
+      "name": "风格",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": null
+    },
+    {
+      "name": "重要主材质",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": "人造板"
+    },
+    {
+      "name": "门开合方式",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": null
+    },
+    {
+      "name": "是否支持定制",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": null
+    },
+    {
+      "name": "重要深度",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": null
+    },
+    {
+      "name": "重要环保等级",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": null
+    },
+    {
+      "name": "是否需拼装",
+      "type": "text",
+      "required": true,
+      "options": [],
+      "defaultValue": "拼装"
+    },
+    {
+      "name": "功能特点",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": null
+    },
+    {
+      "name": "油漆工艺",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": null
+    },
+    {
+      "name": "形状",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": null
+    },
+    {
+      "name": "安装方式",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": null
+    },
+    {
+      "name": "重要背板厚度",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": null
+    },
+    {
+      "name": "重要层数",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": null
+    },
+    {
+      "name": "产地",
+      "type": "text",
+      "required": true,
+      "options": [],
+      "defaultValue": "中国大陆"
+    },
+    {
+      "name": "适用场景",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": null
+    },
+    {
+      "name": "商品资质",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": null
+    },
+    {
+      "name": "材质种类",
+      "type": "text",
+      "required": true,
+      "options": [],
+      "defaultValue": "中密度纤维板"
+    }
+  ],
+  "attributes": {
+    "品牌": "无品牌/无注册商标",
+    "风格": null,
+    "重要主材质": "人造板",
+    "门开合方式": null,
+    "是否支持定制": null,
+    "重要深度": null,
+    "重要环保等级": null,
+    "是否需拼装": "拼装",
+    "功能特点": null,
+    "油漆工艺": null,
+    "形状": null,
+    "安装方式": null,
+    "重要背板厚度": null,
+    "重要层数": null,
+    "产地": "中国大陆",
+    "适用场景": null,
+    "商品资质": null,
+    "材质种类": "中密度纤维板"
+  },
+  "specifications": [
+    {
+      "name": "型号",
+      "values": [],
+      "imagesEnabled": false
+    }
+  ],
+  "shippingTemplate": "我的模板123",
+  "deliveryCommitment": "30天发货及揽收",
+  "services": {
+    "return7Days": true,
+    "fakeOnePayTen": false,
+    "goodsType": "普通商品",
+    "secondHand": "非二手",
+    "customized": "非定制"
+  },
+  "evidence": {
+    "categoryObserved": true,
+    "source": "github-cloud"
+  },
+  "updatedAt": "2026-12-03T08:00:23.885Z"
+}
