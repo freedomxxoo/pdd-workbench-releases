@@ -1,0 +1,194 @@
+{
+  "templateId": "template-20261209073344-49fb5def",
+  "name": "床头柜",
+  "categoryPath": [
+    "住宅家具",
+    "柜类",
+    "床头柜"
+  ],
+  "attributeDefinitions": [
+    {
+      "name": "品牌",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": "无品牌/无注册商标"
+    },
+    {
+      "name": "风格",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": null
+    },
+    {
+      "name": "重要主材质",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": "人造板"
+    },
+    {
+      "name": "是否支持定制",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": "不支持定制"
+    },
+    {
+      "name": "重要功能特点",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": null
+    },
+    {
+      "name": "是否整装",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": "组装"
+    },
+    {
+      "name": "重要油漆工艺",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": null
+    },
+    {
+      "name": "重要环保等级",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": null
+    },
+    {
+      "name": "重要背板厚度",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": null
+    },
+    {
+      "name": "重要深度",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": null
+    },
+    {
+      "name": "桌面形状",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": null
+    },
+    {
+      "name": "重要饰面材质",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": null
+    },
+    {
+      "name": "产地",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": null
+    },
+    {
+      "name": "门开合方式",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": null
+    },
+    {
+      "name": "安装方式",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": null
+    },
+    {
+      "name": "智能等级",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": null
+    },
+    {
+      "name": "供电方式",
+      "type": "text",
+      "required": true,
+      "options": [],
+      "defaultValue": "无需供电"
+    },
+    {
+      "name": "3C认证证书编号",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": null
+    },
+    {
+      "name": "商品资质",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": null
+    },
+    {
+      "name": "重要材质种类",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": "中密度纤维板"
+    }
+  ],
+  "attributes": {
+    "品牌": "无品牌/无注册商标",
+    "风格": null,
+    "重要主材质": "人造板",
+    "是否支持定制": "不支持定制",
+    "重要功能特点": null,
+    "是否整装": "组装",
+    "重要油漆工艺": null,
+    "重要环保等级": null,
+    "重要背板厚度": null,
+    "重要深度": null,
+    "桌面形状": null,
+    "重要饰面材质": null,
+    "产地": null,
+    "门开合方式": null,
+    "安装方式": null,
+    "智能等级": null,
+    "供电方式": "无需供电",
+    "3C认证证书编号": null,
+    "商品资质": null,
+    "重要材质种类": "中密度纤维板"
+  },
+  "specifications": [
+    {
+      "name": "型号",
+      "values": [],
+      "imagesEnabled": false
+    }
+  ],
+  "shippingTemplate": "我的模板123",
+  "deliveryCommitment": "30天发货及揽收",
+  "services": {
+    "return7Days": true,
+    "fakeOnePayTen": false,
+    "goodsType": "普通商品",
+    "secondHand": "非二手",
+    "customized": "非定制"
+  },
+  "evidence": {
+    "categoryObserved": true,
+    "source": "github-cloud"
+  },
+  "updatedAt": "2026-12-09T07:40:43.335Z"
+}

@@ -1,8 +1,19 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-06T10:42:24.673Z",
-  "count": 5,
+  "generatedAt": "2026-12-09T07:41:05.307Z",
+  "count": 6,
   "templates": [
+    {
+      "templateId": "template-20261209073344-49fb5def",
+      "name": "床头柜",
+      "categoryPath": [
+        "住宅家具",
+        "柜类",
+        "床头柜"
+      ],
+      "file": "template-20261209073344-49fb5def.json",
+      "updatedAt": "2026-12-09T07:40:43.335Z"
+    },
     {
       "templateId": "template-20261203082518-8ed6b615",
       "name": "A09",
