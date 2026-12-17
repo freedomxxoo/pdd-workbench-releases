@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-17T07:04:22.319Z",
+  "updatedAt": "2026-12-17T07:18:53.004Z",
   "catalog": [
     {
       "code": "5C-6028暖白",
@@ -3378,6 +3378,104 @@
       "updatedAt": "2026-12-17T06:53:16.773Z"
     },
     {
+      "code": "B79-两门款暖白+卡其色坐垫60cm",
+      "length": 60,
+      "width": 34,
+      "height": 43,
+      "updatedAt": "2026-12-17T07:18:31.847Z"
+    },
+    {
+      "code": "B79-两门款暖白+卡其色坐垫80cm",
+      "length": 80,
+      "width": 34,
+      "height": 43,
+      "updatedAt": "2026-12-17T07:18:32.222Z"
+    },
+    {
+      "code": "B79-两门款深灰+卡其色坐垫60cm",
+      "length": 60,
+      "width": 34,
+      "height": 43,
+      "updatedAt": "2026-12-17T07:18:31.847Z"
+    },
+    {
+      "code": "B79-两门款深灰+卡其色坐垫80cm",
+      "length": 80,
+      "width": 34,
+      "height": 43,
+      "updatedAt": "2026-12-17T07:18:32.222Z"
+    },
+    {
+      "code": "B79-三门款暖白+卡其色坐垫100cm",
+      "length": 100,
+      "width": 34,
+      "height": 43,
+      "updatedAt": "2026-12-17T07:18:32.549Z"
+    },
+    {
+      "code": "B79-三门款深灰+卡其色坐垫100cm",
+      "length": 100,
+      "width": 34,
+      "height": 43,
+      "updatedAt": "2026-12-17T07:18:32.549Z"
+    },
+    {
+      "code": "B79-四门款暖白+卡其色坐垫120cm",
+      "length": 120,
+      "width": 34,
+      "height": 43,
+      "updatedAt": "2026-12-17T07:18:33.214Z"
+    },
+    {
+      "code": "B79-四门款深灰+卡其色坐垫120cm",
+      "length": 120,
+      "width": 34,
+      "height": 43,
+      "updatedAt": "2026-12-17T07:18:33.214Z"
+    },
+    {
+      "code": "C01-33cm单抽暖白",
+      "length": 33,
+      "width": 26,
+      "height": 60,
+      "updatedAt": "2026-12-17T07:17:56.969Z"
+    },
+    {
+      "code": "C01-33cm单抽欧文莱灰",
+      "length": 33,
+      "width": 26,
+      "height": 60,
+      "updatedAt": "2026-12-17T07:17:56.969Z"
+    },
+    {
+      "code": "C01-40cm单抽暖白",
+      "length": 40,
+      "width": 34,
+      "height": 70,
+      "updatedAt": "2026-12-17T07:17:57.334Z"
+    },
+    {
+      "code": "C01-40cm单抽欧文莱灰",
+      "length": 40,
+      "width": 34,
+      "height": 70,
+      "updatedAt": "2026-12-17T07:17:57.334Z"
+    },
+    {
+      "code": "C01-40cm双抽暖白",
+      "length": 40,
+      "width": 34,
+      "height": 70,
+      "updatedAt": "2026-12-17T07:17:57.678Z"
+    },
+    {
+      "code": "C01-40cm双抽欧文莱灰",
+      "length": 40,
+      "width": 34,
+      "height": 70,
+      "updatedAt": "2026-12-17T07:17:57.678Z"
+    },
+    {
       "code": "C06-单抽100白大理石",
       "length": 100,
       "width": 48,
@@ -3705,6 +3803,13 @@
       "width": 60,
       "height": 42,
       "updatedAt": "2026-12-17T07:00:01.533Z"
+    },
+    {
+      "code": "CTG001暖白",
+      "length": 24,
+      "width": 20,
+      "height": 30,
+      "updatedAt": "2026-12-17T07:14:37.367Z"
     },
     {
       "code": "CU-8045白大理石",
@@ -4085,6 +4190,90 @@
       "updatedAt": "2026-12-17T06:14:31.582Z"
     },
     {
+      "code": "H803-100白纹理+黑架",
+      "length": 100,
+      "width": 48,
+      "height": 45,
+      "updatedAt": "2026-12-17T07:06:14.719Z"
+    },
+    {
+      "code": "H803-100白纹理+黑架+玻璃",
+      "length": 100,
+      "width": 48,
+      "height": 45,
+      "updatedAt": "2026-12-17T07:06:15.110Z"
+    },
+    {
+      "code": "H803-100黑纹理+黑架",
+      "length": 100,
+      "width": 48,
+      "height": 45,
+      "updatedAt": "2026-12-17T07:06:14.719Z"
+    },
+    {
+      "code": "H803-100黑纹理+黑架+玻璃",
+      "length": 100,
+      "width": 48,
+      "height": 45,
+      "updatedAt": "2026-12-17T07:06:15.110Z"
+    },
+    {
+      "code": "H803-120白纹理+黑架",
+      "length": 120,
+      "width": 60,
+      "height": 45,
+      "updatedAt": "2026-12-17T07:06:15.454Z"
+    },
+    {
+      "code": "H803-120白纹理+黑架+玻璃",
+      "length": 120,
+      "width": 60,
+      "height": 45,
+      "updatedAt": "2026-12-17T07:06:15.806Z"
+    },
+    {
+      "code": "H803-120黑纹理+黑架",
+      "length": 120,
+      "width": 60,
+      "height": 45,
+      "updatedAt": "2026-12-17T07:06:15.454Z"
+    },
+    {
+      "code": "H803-120黑纹理+黑架+玻璃",
+      "length": 120,
+      "width": 60,
+      "height": 45,
+      "updatedAt": "2026-12-17T07:06:15.806Z"
+    },
+    {
+      "code": "H803-140白纹理+黑架",
+      "length": 140,
+      "width": 60,
+      "height": 45,
+      "updatedAt": "2026-12-17T07:06:16.150Z"
+    },
+    {
+      "code": "H803-140白纹理+黑架+玻璃",
+      "length": 140,
+      "width": 60,
+      "height": 45,
+      "updatedAt": "2026-12-17T07:06:17.308Z"
+    },
+    {
+      "code": "H803-140黑纹理+黑架",
+      "length": 140,
+      "width": 60,
+      "height": 45,
+      "updatedAt": "2026-12-17T07:06:16.150Z"
+    },
+    {
+      "code": "H803-140黑纹理+黑架+玻璃",
+      "length": 140,
+      "width": 60,
+      "height": 45,
+      "updatedAt": "2026-12-17T07:06:17.308Z"
+    },
+    {
       "code": "P01-三抽37北欧枫木",
       "length": 37,
       "width": 34,
@@ -4146,6 +4335,48 @@
       "width": 34,
       "height": 59,
       "updatedAt": "2026-12-17T05:42:12.036Z"
+    },
+    {
+      "code": "P011-三抽一门60北欧枫木",
+      "length": 60,
+      "width": 34,
+      "height": 59,
+      "updatedAt": "2026-12-17T07:09:11.016Z"
+    },
+    {
+      "code": "P011-三抽一门60黑橡木",
+      "length": 60,
+      "width": 34,
+      "height": 59,
+      "updatedAt": "2026-12-17T07:09:11.016Z"
+    },
+    {
+      "code": "P011-三抽一门60暖白",
+      "length": 60,
+      "width": 34,
+      "height": 59,
+      "updatedAt": "2026-12-17T07:09:11.016Z"
+    },
+    {
+      "code": "P106-三抽一门60北欧枫木",
+      "length": 60,
+      "width": 34,
+      "height": 59,
+      "updatedAt": "2026-12-17T07:09:16.740Z"
+    },
+    {
+      "code": "P106-三抽一门60黑橡木",
+      "length": 60,
+      "width": 34,
+      "height": 59,
+      "updatedAt": "2026-12-17T07:09:17.334Z"
+    },
+    {
+      "code": "P106-三抽一门60暖白",
+      "length": 60,
+      "width": 34,
+      "height": 59,
+      "updatedAt": "2026-12-17T07:09:17.846Z"
     },
     {
       "code": "P289-加高30CM深胡桃",
