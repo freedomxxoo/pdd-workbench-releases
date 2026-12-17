@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-17T06:33:48.255Z",
+  "updatedAt": "2026-12-17T06:48:19.665Z",
   "catalog": [
     {
       "code": "5C-6028暖白",
@@ -2041,6 +2041,90 @@
       "updatedAt": "2026-12-17T05:29:46.748Z"
     },
     {
+      "code": "236-100白纹理+黑架",
+      "length": 100,
+      "width": 48,
+      "height": 46,
+      "updatedAt": "2026-12-17T06:34:39.054Z"
+    },
+    {
+      "code": "236-100白纹理+黑架+玻璃",
+      "length": 100,
+      "width": 48,
+      "height": 46,
+      "updatedAt": "2026-12-17T06:34:27.909Z"
+    },
+    {
+      "code": "236-100黑纹理+黑架",
+      "length": 100,
+      "width": 48,
+      "height": 46,
+      "updatedAt": "2026-12-17T06:34:39.054Z"
+    },
+    {
+      "code": "236-100黑纹理+黑架+玻璃",
+      "length": 100,
+      "width": 48,
+      "height": 46,
+      "updatedAt": "2026-12-17T06:34:27.909Z"
+    },
+    {
+      "code": "236-120白纹理+黑架",
+      "length": 120,
+      "width": 60,
+      "height": 46,
+      "updatedAt": "2026-12-17T06:35:01.917Z"
+    },
+    {
+      "code": "236-120白纹理+黑架+玻璃",
+      "length": 120,
+      "width": 60,
+      "height": 46,
+      "updatedAt": "2026-12-17T06:34:52.724Z"
+    },
+    {
+      "code": "236-120黑纹理+黑架",
+      "length": 120,
+      "width": 60,
+      "height": 46,
+      "updatedAt": "2026-12-17T06:35:01.917Z"
+    },
+    {
+      "code": "236-120黑纹理+黑架+玻璃",
+      "length": 120,
+      "width": 60,
+      "height": 46,
+      "updatedAt": "2026-12-17T06:34:52.724Z"
+    },
+    {
+      "code": "236-140白纹理+黑架",
+      "length": 140,
+      "width": 60,
+      "height": 46,
+      "updatedAt": "2026-12-17T06:35:15.445Z"
+    },
+    {
+      "code": "236-140白纹理+黑架+玻璃",
+      "length": 140,
+      "width": 60,
+      "height": 46,
+      "updatedAt": "2026-12-17T06:35:15.948Z"
+    },
+    {
+      "code": "236-140黑纹理+黑架",
+      "length": 140,
+      "width": 60,
+      "height": 46,
+      "updatedAt": "2026-12-17T06:35:15.445Z"
+    },
+    {
+      "code": "236-140黑纹理+黑架+玻璃",
+      "length": 140,
+      "width": 60,
+      "height": 46,
+      "updatedAt": "2026-12-17T06:35:15.948Z"
+    },
+    {
       "code": "801-6040单桌暖白",
       "length": 60,
       "width": 40,
@@ -2116,6 +2200,426 @@
       "width": 40,
       "height": 73,
       "updatedAt": "2026-12-17T05:45:26.252Z"
+    },
+    {
+      "code": "A02-80双层白色",
+      "length": 80,
+      "width": 40,
+      "height": 74,
+      "updatedAt": "2026-12-17T06:36:03.989Z"
+    },
+    {
+      "code": "A02-80双层拉丝黑橡木色",
+      "length": 80,
+      "width": 40,
+      "height": 74,
+      "updatedAt": "2026-12-17T06:36:03.989Z"
+    },
+    {
+      "code": "A02-80双层橡木色",
+      "length": 80,
+      "width": 40,
+      "height": 74,
+      "updatedAt": "2026-12-17T06:36:03.989Z"
+    },
+    {
+      "code": "A02-100双层白色",
+      "length": 100,
+      "width": 40,
+      "height": 74,
+      "updatedAt": "2026-12-17T06:36:04.740Z"
+    },
+    {
+      "code": "A02-100双层拉丝黑橡木色",
+      "length": 100,
+      "width": 40,
+      "height": 74,
+      "updatedAt": "2026-12-17T06:36:04.740Z"
+    },
+    {
+      "code": "A02-100双层橡木色",
+      "length": 100,
+      "width": 40,
+      "height": 74,
+      "updatedAt": "2026-12-17T06:36:04.740Z"
+    },
+    {
+      "code": "A02-120双层白色",
+      "length": 120,
+      "width": 40,
+      "height": 74,
+      "updatedAt": "2026-12-17T06:36:05.205Z"
+    },
+    {
+      "code": "A02-120双层拉丝黑橡木色",
+      "length": 120,
+      "width": 40,
+      "height": 74,
+      "updatedAt": "2026-12-17T06:36:05.205Z"
+    },
+    {
+      "code": "A02-120双层橡木色",
+      "length": 120,
+      "width": 40,
+      "height": 74,
+      "updatedAt": "2026-12-17T06:36:05.205Z"
+    },
+    {
+      "code": "A02-140双层白色",
+      "length": 140,
+      "width": 40,
+      "height": 74,
+      "updatedAt": "2026-12-17T06:36:05.707Z"
+    },
+    {
+      "code": "A02-140双层拉丝黑橡木色",
+      "length": 140,
+      "width": 40,
+      "height": 74,
+      "updatedAt": "2026-12-17T06:36:05.707Z"
+    },
+    {
+      "code": "A02-140双层橡木色",
+      "length": 140,
+      "width": 40,
+      "height": 74,
+      "updatedAt": "2026-12-17T06:36:05.707Z"
+    },
+    {
+      "code": "A03-120*80黑胡桃",
+      "length": 120,
+      "width": 80,
+      "height": 75,
+      "updatedAt": "2026-12-17T06:40:58.581Z"
+    },
+    {
+      "code": "A03-120*80碳纤维",
+      "length": 120,
+      "width": 80,
+      "height": 75,
+      "updatedAt": "2026-12-17T06:40:58.581Z"
+    },
+    {
+      "code": "A03-120*100黑胡桃",
+      "length": 120,
+      "width": 100,
+      "height": 75,
+      "updatedAt": "2026-12-17T06:40:59.052Z"
+    },
+    {
+      "code": "A03-120*100碳纤维",
+      "length": 120,
+      "width": 100,
+      "height": 75,
+      "updatedAt": "2026-12-17T06:40:59.052Z"
+    },
+    {
+      "code": "A03-140*100黑胡桃",
+      "length": 140,
+      "width": 100,
+      "height": 75,
+      "updatedAt": "2026-12-17T06:40:59.517Z"
+    },
+    {
+      "code": "A03-140*100碳纤维",
+      "length": 140,
+      "width": 100,
+      "height": 75,
+      "updatedAt": "2026-12-17T06:40:59.517Z"
+    },
+    {
+      "code": "A03-140*120黑胡桃",
+      "length": 140,
+      "width": 120,
+      "height": 75,
+      "updatedAt": "2026-12-17T06:40:59.932Z"
+    },
+    {
+      "code": "A03-140*120碳纤维",
+      "length": 140,
+      "width": 120,
+      "height": 75,
+      "updatedAt": "2026-12-17T06:40:59.932Z"
+    },
+    {
+      "code": "A03-160*100黑胡桃",
+      "length": 160,
+      "width": 100,
+      "height": 75,
+      "updatedAt": "2026-12-17T06:41:00.460Z"
+    },
+    {
+      "code": "A03-160*100碳纤维",
+      "length": 160,
+      "width": 100,
+      "height": 75,
+      "updatedAt": "2026-12-17T06:41:00.460Z"
+    },
+    {
+      "code": "A03-160*120黑胡桃",
+      "length": 160,
+      "width": 120,
+      "height": 75,
+      "updatedAt": "2026-12-17T06:41:00.810Z"
+    },
+    {
+      "code": "A03-160*120碳纤维",
+      "length": 160,
+      "width": 120,
+      "height": 75,
+      "updatedAt": "2026-12-17T06:41:00.810Z"
+    },
+    {
+      "code": "A04-80黑色",
+      "length": 80,
+      "width": 50,
+      "height": 75,
+      "updatedAt": "2026-12-17T06:46:02.213Z"
+    },
+    {
+      "code": "A04-80暖白",
+      "length": 80,
+      "width": 50,
+      "height": 75,
+      "updatedAt": "2026-12-17T06:46:02.213Z"
+    },
+    {
+      "code": "A04-80岩板灰",
+      "length": 80,
+      "width": 50,
+      "height": 75,
+      "updatedAt": "2026-12-17T06:46:02.213Z"
+    },
+    {
+      "code": "A04-100黑色",
+      "length": 100,
+      "width": 60,
+      "height": 75,
+      "updatedAt": "2026-12-17T06:46:03.028Z"
+    },
+    {
+      "code": "A04-100暖白",
+      "length": 100,
+      "width": 60,
+      "height": 75,
+      "updatedAt": "2026-12-17T06:46:03.028Z"
+    },
+    {
+      "code": "A04-100岩板灰",
+      "length": 100,
+      "width": 60,
+      "height": 75,
+      "updatedAt": "2026-12-17T06:46:03.028Z"
+    },
+    {
+      "code": "A04-120黑色",
+      "length": 120,
+      "width": 60,
+      "height": 75,
+      "updatedAt": "2026-12-17T06:46:03.500Z"
+    },
+    {
+      "code": "A04-120暖白",
+      "length": 120,
+      "width": 60,
+      "height": 75,
+      "updatedAt": "2026-12-17T06:46:03.500Z"
+    },
+    {
+      "code": "A04-120岩板灰",
+      "length": 120,
+      "width": 60,
+      "height": 75,
+      "updatedAt": "2026-12-17T06:46:03.500Z"
+    },
+    {
+      "code": "A04-140黑色",
+      "length": 140,
+      "width": 60,
+      "height": 75,
+      "updatedAt": "2026-12-17T06:46:03.932Z"
+    },
+    {
+      "code": "A04-140暖白",
+      "length": 140,
+      "width": 60,
+      "height": 75,
+      "updatedAt": "2026-12-17T06:46:03.932Z"
+    },
+    {
+      "code": "A04-140岩板灰",
+      "length": 140,
+      "width": 60,
+      "height": 75,
+      "updatedAt": "2026-12-17T06:46:03.932Z"
+    },
+    {
+      "code": "A08-80单层白色",
+      "length": 80,
+      "width": 40,
+      "height": 74,
+      "updatedAt": "2026-12-17T06:48:00.245Z"
+    },
+    {
+      "code": "A08-80单层拉丝黑橡木色",
+      "length": 80,
+      "width": 40,
+      "height": 74,
+      "updatedAt": "2026-12-17T06:48:00.245Z"
+    },
+    {
+      "code": "A08-80单层橡木色",
+      "length": 80,
+      "width": 40,
+      "height": 74,
+      "updatedAt": "2026-12-17T06:48:00.245Z"
+    },
+    {
+      "code": "A08-80双层白色",
+      "length": 80,
+      "width": 40,
+      "height": 74,
+      "updatedAt": "2026-12-17T06:48:00.661Z"
+    },
+    {
+      "code": "A08-80双层拉丝黑橡木色",
+      "length": 80,
+      "width": 40,
+      "height": 74,
+      "updatedAt": "2026-12-17T06:48:00.661Z"
+    },
+    {
+      "code": "A08-80双层橡木色",
+      "length": 80,
+      "width": 40,
+      "height": 74,
+      "updatedAt": "2026-12-17T06:48:00.661Z"
+    },
+    {
+      "code": "A08-100单层白色",
+      "length": 100,
+      "width": 40,
+      "height": 74,
+      "updatedAt": "2026-12-17T06:48:01.068Z"
+    },
+    {
+      "code": "A08-100单层拉丝黑橡木色",
+      "length": 100,
+      "width": 40,
+      "height": 74,
+      "updatedAt": "2026-12-17T06:48:01.068Z"
+    },
+    {
+      "code": "A08-100单层橡木色",
+      "length": 100,
+      "width": 40,
+      "height": 74,
+      "updatedAt": "2026-12-17T06:48:01.068Z"
+    },
+    {
+      "code": "A08-100双层白色",
+      "length": 100,
+      "width": 40,
+      "height": 74,
+      "updatedAt": "2026-12-17T06:48:01.469Z"
+    },
+    {
+      "code": "A08-100双层拉丝黑橡木色",
+      "length": 100,
+      "width": 40,
+      "height": 74,
+      "updatedAt": "2026-12-17T06:48:01.469Z"
+    },
+    {
+      "code": "A08-100双层橡木色",
+      "length": 100,
+      "width": 40,
+      "height": 74,
+      "updatedAt": "2026-12-17T06:48:01.469Z"
+    },
+    {
+      "code": "A08-120单层白色",
+      "length": 120,
+      "width": 40,
+      "height": 74,
+      "updatedAt": "2026-12-17T06:48:01.902Z"
+    },
+    {
+      "code": "A08-120单层拉丝黑橡木色",
+      "length": 120,
+      "width": 40,
+      "height": 74,
+      "updatedAt": "2026-12-17T06:48:01.902Z"
+    },
+    {
+      "code": "A08-120单层橡木色",
+      "length": 120,
+      "width": 40,
+      "height": 74,
+      "updatedAt": "2026-12-17T06:48:01.902Z"
+    },
+    {
+      "code": "A08-120双层白色",
+      "length": 120,
+      "width": 40,
+      "height": 74,
+      "updatedAt": "2026-12-17T06:48:02.342Z"
+    },
+    {
+      "code": "A08-120双层拉丝黑橡木色",
+      "length": 120,
+      "width": 40,
+      "height": 74,
+      "updatedAt": "2026-12-17T06:48:02.342Z"
+    },
+    {
+      "code": "A08-120双层橡木色",
+      "length": 120,
+      "width": 40,
+      "height": 74,
+      "updatedAt": "2026-12-17T06:48:02.342Z"
+    },
+    {
+      "code": "A08-140单层白色",
+      "length": 140,
+      "width": 40,
+      "height": 74,
+      "updatedAt": "2026-12-17T06:48:02.870Z"
+    },
+    {
+      "code": "A08-140单层拉丝黑橡木色",
+      "length": 140,
+      "width": 40,
+      "height": 74,
+      "updatedAt": "2026-12-17T06:48:02.870Z"
+    },
+    {
+      "code": "A08-140单层橡木色",
+      "length": 140,
+      "width": 40,
+      "height": 74,
+      "updatedAt": "2026-12-17T06:48:02.870Z"
+    },
+    {
+      "code": "A08-140双层白色",
+      "length": 140,
+      "width": 40,
+      "height": 74,
+      "updatedAt": "2026-12-17T06:48:03.342Z"
+    },
+    {
+      "code": "A08-140双层拉丝黑橡木色",
+      "length": 140,
+      "width": 40,
+      "height": 74,
+      "updatedAt": "2026-12-17T06:48:03.342Z"
+    },
+    {
+      "code": "A08-140双层橡木色",
+      "length": 140,
+      "width": 40,
+      "height": 74,
+      "updatedAt": "2026-12-17T06:48:03.342Z"
     },
     {
       "code": "A09-80单层白色",
@@ -2473,6 +2977,90 @@
       "width": 60,
       "height": 74,
       "updatedAt": "2026-12-17T06:33:10.404Z"
+    },
+    {
+      "code": "A80-80黑色",
+      "length": 80,
+      "width": 50,
+      "height": 75,
+      "updatedAt": "2026-12-17T06:46:04.925Z"
+    },
+    {
+      "code": "A80-80暖白",
+      "length": 80,
+      "width": 50,
+      "height": 75,
+      "updatedAt": "2026-12-17T06:46:04.925Z"
+    },
+    {
+      "code": "A80-80岩板灰",
+      "length": 80,
+      "width": 50,
+      "height": 75,
+      "updatedAt": "2026-12-17T06:46:04.925Z"
+    },
+    {
+      "code": "A80-100黑色",
+      "length": 100,
+      "width": 60,
+      "height": 75,
+      "updatedAt": "2026-12-17T06:46:05.428Z"
+    },
+    {
+      "code": "A80-100暖白",
+      "length": 100,
+      "width": 60,
+      "height": 75,
+      "updatedAt": "2026-12-17T06:46:05.428Z"
+    },
+    {
+      "code": "A80-100岩板灰",
+      "length": 100,
+      "width": 60,
+      "height": 75,
+      "updatedAt": "2026-12-17T06:46:05.428Z"
+    },
+    {
+      "code": "A80-120黑色",
+      "length": 120,
+      "width": 60,
+      "height": 75,
+      "updatedAt": "2026-12-17T06:46:05.924Z"
+    },
+    {
+      "code": "A80-120暖白",
+      "length": 120,
+      "width": 60,
+      "height": 75,
+      "updatedAt": "2026-12-17T06:46:05.924Z"
+    },
+    {
+      "code": "A80-120岩板灰",
+      "length": 120,
+      "width": 60,
+      "height": 75,
+      "updatedAt": "2026-12-17T06:46:05.924Z"
+    },
+    {
+      "code": "A80-140黑色",
+      "length": 140,
+      "width": 60,
+      "height": 75,
+      "updatedAt": "2026-12-17T06:46:06.388Z"
+    },
+    {
+      "code": "A80-140暖白",
+      "length": 140,
+      "width": 60,
+      "height": 75,
+      "updatedAt": "2026-12-17T06:46:06.388Z"
+    },
+    {
+      "code": "A80-140岩板灰",
+      "length": 140,
+      "width": 60,
+      "height": 75,
+      "updatedAt": "2026-12-17T06:46:06.388Z"
     },
     {
       "code": "G13A帝王灰单抽+木腿",
