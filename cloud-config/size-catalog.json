@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-17T05:12:34.422Z",
+  "updatedAt": "2026-12-17T05:37:38.533Z",
   "catalog": [
     {
       "code": "5C-6028暖白",
@@ -1955,6 +1955,160 @@
       "width": 28,
       "height": 60,
       "updatedAt": "2026-12-17T04:38:31.604Z"
+    },
+    {
+      "code": "082双抽-暖白60CM",
+      "length": 60,
+      "width": 40,
+      "height": 71,
+      "updatedAt": "2026-12-17T05:28:49.453Z"
+    },
+    {
+      "code": "082双抽-暖白70CM",
+      "length": 70,
+      "width": 40,
+      "height": 71,
+      "updatedAt": "2026-12-17T05:29:19.310Z"
+    },
+    {
+      "code": "082双抽-暖白80CM",
+      "length": 80,
+      "width": 40,
+      "height": 71,
+      "updatedAt": "2026-12-17T05:29:20.148Z"
+    },
+    {
+      "code": "082双抽-橡胶木60CM",
+      "length": 60,
+      "width": 40,
+      "height": 71,
+      "updatedAt": "2026-12-17T05:28:49.453Z"
+    },
+    {
+      "code": "082双抽-橡胶木70CM",
+      "length": 70,
+      "width": 40,
+      "height": 71,
+      "updatedAt": "2026-12-17T05:29:19.310Z"
+    },
+    {
+      "code": "082双抽-橡胶木80CM",
+      "length": 80,
+      "width": 40,
+      "height": 71,
+      "updatedAt": "2026-12-17T05:29:20.148Z"
+    },
+    {
+      "code": "082主机-暖白60CM",
+      "length": 60,
+      "width": 40,
+      "height": 71,
+      "updatedAt": "2026-12-17T05:29:45.741Z"
+    },
+    {
+      "code": "082主机-暖白70CM",
+      "length": 70,
+      "width": 40,
+      "height": 71,
+      "updatedAt": "2026-12-17T05:29:46.261Z"
+    },
+    {
+      "code": "082主机-暖白80CM",
+      "length": 80,
+      "width": 40,
+      "height": 71,
+      "updatedAt": "2026-12-17T05:29:46.748Z"
+    },
+    {
+      "code": "082主机-橡胶木60CM",
+      "length": 60,
+      "width": 40,
+      "height": 71,
+      "updatedAt": "2026-12-17T05:29:45.741Z"
+    },
+    {
+      "code": "082主机-橡胶木70CM",
+      "length": 70,
+      "width": 40,
+      "height": 71,
+      "updatedAt": "2026-12-17T05:29:46.261Z"
+    },
+    {
+      "code": "082主机-橡胶木80CM",
+      "length": 80,
+      "width": 40,
+      "height": 71,
+      "updatedAt": "2026-12-17T05:29:46.748Z"
+    },
+    {
+      "code": "R90-莫兰迪灰+白",
+      "length": 90,
+      "width": 30,
+      "height": 80,
+      "updatedAt": "2026-12-17T05:32:50.551Z"
+    },
+    {
+      "code": "R90-深灰+浅灰",
+      "length": 90,
+      "width": 30,
+      "height": 80,
+      "updatedAt": "2026-12-17T05:32:50.551Z"
+    },
+    {
+      "code": "R120-莫兰迪灰+白",
+      "length": 120,
+      "width": 30,
+      "height": 80,
+      "updatedAt": "2026-12-17T05:32:51.037Z"
+    },
+    {
+      "code": "R120-深灰+浅灰",
+      "length": 120,
+      "width": 30,
+      "height": 80,
+      "updatedAt": "2026-12-17T05:32:51.037Z"
+    },
+    {
+      "code": "Z18-100暖白右转角",
+      "length": 100,
+      "width": 70,
+      "height": 74,
+      "updatedAt": "2026-12-17T05:31:28.775Z"
+    },
+    {
+      "code": "Z18-100暖白左转角",
+      "length": 100,
+      "width": 70,
+      "height": 74,
+      "updatedAt": "2026-12-17T05:31:28.775Z"
+    },
+    {
+      "code": "Z18-120暖白右转角",
+      "length": 120,
+      "width": 70,
+      "height": 74,
+      "updatedAt": "2026-12-17T05:31:29.356Z"
+    },
+    {
+      "code": "Z18-120暖白左转角",
+      "length": 120,
+      "width": 70,
+      "height": 74,
+      "updatedAt": "2026-12-17T05:31:29.356Z"
+    },
+    {
+      "code": "Z18-140暖白右转角",
+      "length": 140,
+      "width": 70,
+      "height": 74,
+      "updatedAt": "2026-12-17T05:31:29.860Z"
+    },
+    {
+      "code": "Z18-140暖白左转角",
+      "length": 140,
+      "width": 70,
+      "height": 74,
+      "updatedAt": "2026-12-17T05:31:29.860Z"
     }
   ]
 }
