@@ -1,0 +1,147 @@
+{
+  "templateId": "template-20261221105510-c1da9109",
+  "name": "文件柜",
+  "categoryPath": [
+    "商业/办公家具",
+    "办公家具",
+    "办公柜类",
+    "文件柜"
+  ],
+  "attributeDefinitions": [
+    {
+      "name": "品牌",
+      "type": "text",
+      "required": true,
+      "options": [],
+      "defaultValue": "无品牌/无注册商标"
+    },
+    {
+      "name": "材质厚度",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": null
+    },
+    {
+      "name": "是否整装",
+      "type": "text",
+      "required": true,
+      "options": [],
+      "defaultValue": "组装"
+    },
+    {
+      "name": "单层承重",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": null
+    },
+    {
+      "name": "功能",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": null
+    },
+    {
+      "name": "是否带锁",
+      "type": "text",
+      "required": true,
+      "options": [],
+      "defaultValue": "带锁"
+    },
+    {
+      "name": "开合方式",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": null
+    },
+    {
+      "name": "重要产地",
+      "type": "text",
+      "required": true,
+      "options": [],
+      "defaultValue": "中国大陆"
+    },
+    {
+      "name": "主材质",
+      "type": "text",
+      "required": true,
+      "options": [],
+      "defaultValue": "人造板"
+    },
+    {
+      "name": "层数",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": null
+    },
+    {
+      "name": "风格",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": null
+    },
+    {
+      "name": "重要环保等级",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": null
+    },
+    {
+      "name": "锁具类型",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": null
+    },
+    {
+      "name": "商品资质",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": null
+    }
+  ],
+  "attributes": {
+    "品牌": "无品牌/无注册商标",
+    "材质厚度": null,
+    "是否整装": "组装",
+    "单层承重": null,
+    "功能": null,
+    "是否带锁": "带锁",
+    "开合方式": null,
+    "重要产地": "中国大陆",
+    "主材质": "人造板",
+    "层数": null,
+    "风格": null,
+    "重要环保等级": null,
+    "锁具类型": null,
+    "商品资质": null
+  },
+  "specifications": [
+    {
+      "name": "型号",
+      "values": [],
+      "imagesEnabled": false
+    }
+  ],
+  "shippingTemplate": "我的模板123",
+  "deliveryCommitment": "30天发货及揽收",
+  "services": {
+    "return7Days": true,
+    "fakeOnePayTen": false,
+    "goodsType": "普通商品",
+    "secondHand": "非二手",
+    "customized": "非定制"
+  },
+  "evidence": {
+    "categoryObserved": true,
+    "source": "github-cloud"
+  },
+  "updatedAt": "2026-12-22T05:59:28.411Z"
+}

@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-15T02:01:09.183Z",
-  "count": 6,
+  "generatedAt": "2026-12-22T05:59:47.795Z",
+  "count": 7,
   "templates": [
     {
       "templateId": "template-20261209073344-49fb5def",
@@ -13,6 +13,18 @@
       ],
       "file": "template-20261209073344-49fb5def.json",
       "updatedAt": "2026-12-09T07:40:43.335Z"
+    },
+    {
+      "templateId": "template-20261221105510-c1da9109",
+      "name": "文件柜",
+      "categoryPath": [
+        "商业/办公家具",
+        "办公家具",
+        "办公柜类",
+        "文件柜"
+      ],
+      "file": "template-20261221105510-c1da9109.json",
+      "updatedAt": "2026-12-22T05:59:28.411Z"
     },
     {
       "templateId": "template-20261203082518-8ed6b615",
