@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-23T01:51:25.620Z",
+  "groups": [
+    {
+      "id": "sm-mxzfgqfh",
+      "name": "P01",
+      "codes": [
+        "P01",
+        "P011",
+        "P106"
+      ],
+      "note": "",
+      "updatedAt": "2026-12-23T01:02:51.417Z"
+    },
+    {
+      "id": "sm-mxzfi2ei",
+      "name": "RXG",
+      "codes": [
+        "R",
+        "RXG"
+      ],
+      "note": "",
+      "updatedAt": "2026-12-23T01:03:24.165Z"
+    },
+    {
+      "id": "sm-mxzfim3z",
+      "name": "A02",
+      "codes": [
+        "A02",
+        "A116",
+        "A08",
+        "A09"
+      ],
+      "note": "",
+      "updatedAt": "2026-12-23T01:06:09.095Z"
+    }
+  ]
+}
