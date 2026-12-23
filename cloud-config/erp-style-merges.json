@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T01:51:25.620Z",
+  "updatedAt": "2026-12-23T06:54:46.872Z",
   "groups": [
     {
       "id": "sm-mxzfgqfh",
@@ -34,6 +34,16 @@
       ],
       "note": "",
       "updatedAt": "2026-12-23T01:06:09.095Z"
+    },
+    {
+      "id": "sm-mxzryt13",
+      "name": "A80",
+      "codes": [
+        "A80",
+        "A657"
+      ],
+      "note": "",
+      "updatedAt": "2026-12-23T06:52:19.058Z"
     }
   ]
 }
