@@ -1,0 +1,11 @@
+{
+  "format": "pdd-hot-update-v1",
+  "version": "1.1.85",
+  "releaseDate": "2026-12-25T02:06:50.789Z",
+  "depsHash": "4fa691a0c920a6752d4e77381d982a07408dd744ea3123f5ff900edd12b6ba5e",
+  "bundleFile": "app-bundle-1.1.85.json.gz",
+  "bundleSha256": "63bfdaf06d017f5c146c82fe47cbdee8f8a8d6b481483e6309fa6c43e3085d65",
+  "bundleBytes": 626972,
+  "rawBytes": 2507940,
+  "fileCount": 105
+}
