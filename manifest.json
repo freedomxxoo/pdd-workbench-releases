@@ -1,0 +1,24 @@
+{
+  "format": "pdd-erp-data-manifest-v1",
+  "updatedAt": "2026-12-25T02:40:53.678Z",
+  "datasets": {
+    "sales": {
+      "file": "erp-sales.enc.json",
+      "ciphertextSha256": "929406f12f48b94745dcd1cd053e8d5e38584d6c51d91effd5ba346d6d11e964",
+      "publishedAt": "2026-12-25T02:40:53.678Z",
+      "encryptedByteLength": 52310
+    },
+    "productSales": {
+      "file": "erp-product-sales.enc.json",
+      "ciphertextSha256": "5dd00bba911b5b27d91aeab04c75c2e5678cac307069dc58f439d1a21d0e24e4",
+      "publishedAt": "2026-12-25T02:40:53.678Z",
+      "encryptedByteLength": 668613
+    },
+    "orderSales": {
+      "file": "erp-order-sales.enc.json",
+      "ciphertextSha256": "8c700bbb7a9fd8df9733d10e5c0a301e974a77397e4e6e602e9f5163aec3a93b",
+      "publishedAt": "2026-12-25T02:40:53.678Z",
+      "encryptedByteLength": 1952487
+    }
+  }
+}
