@@ -1,0 +1,170 @@
+{
+  "templateId": "template-20261229075042-c28e86aa",
+  "name": "梳妆台",
+  "categoryPath": [
+    "住宅家具",
+    "桌子/案/台",
+    "梳妆台/桌"
+  ],
+  "attributeDefinitions": [
+    {
+      "name": "品牌",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": "无品牌/无注册商标"
+    },
+    {
+      "name": "风格",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": "北欧风"
+    },
+    {
+      "name": "重要主材质",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": "人造板"
+    },
+    {
+      "name": "是否支持定制",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": "不支持定制"
+    },
+    {
+      "name": "附加功能",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": null
+    },
+    {
+      "name": "门数量",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": null
+    },
+    {
+      "name": "是否整装",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": "组装"
+    },
+    {
+      "name": "适用人群",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": "成人"
+    },
+    {
+      "name": "重要饰面材质",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": null
+    },
+    {
+      "name": "镜子形状",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": "圆形"
+    },
+    {
+      "name": "重要环保等级",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": null
+    },
+    {
+      "name": "重要台面厚度",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": null
+    },
+    {
+      "name": "油漆工艺",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": null
+    },
+    {
+      "name": "产地",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": null
+    },
+    {
+      "name": "台面形状",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": null
+    },
+    {
+      "name": "商品资质",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": null
+    },
+    {
+      "name": "材质种类",
+      "type": "text",
+      "required": false,
+      "options": [],
+      "defaultValue": "中密度纤维板"
+    }
+  ],
+  "attributes": {
+    "品牌": "无品牌/无注册商标",
+    "风格": "北欧风",
+    "重要主材质": "人造板",
+    "是否支持定制": "不支持定制",
+    "附加功能": null,
+    "门数量": null,
+    "是否整装": "组装",
+    "适用人群": "成人",
+    "重要饰面材质": null,
+    "镜子形状": "圆形",
+    "重要环保等级": null,
+    "重要台面厚度": null,
+    "油漆工艺": null,
+    "产地": null,
+    "台面形状": null,
+    "商品资质": null,
+    "材质种类": "中密度纤维板"
+  },
+  "specifications": [
+    {
+      "name": "型号",
+      "values": [],
+      "imagesEnabled": false
+    }
+  ],
+  "shippingTemplate": "我的模板123",
+  "deliveryCommitment": "30天发货及揽收",
+  "services": {
+    "return7Days": true,
+    "fakeOnePayTen": false,
+    "goodsType": "普通商品",
+    "secondHand": "非二手",
+    "customized": "非定制"
+  },
+  "evidence": {
+    "categoryObserved": true,
+    "source": "github-cloud"
+  },
+  "updatedAt": "2026-12-29T07:55:22.648Z"
+}

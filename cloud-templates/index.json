@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-22T05:59:47.795Z",
-  "count": 7,
+  "generatedAt": "2026-12-29T07:55:31.242Z",
+  "count": 8,
   "templates": [
     {
       "templateId": "template-20261209073344-49fb5def",
@@ -13,6 +13,17 @@
       ],
       "file": "template-20261209073344-49fb5def.json",
       "updatedAt": "2026-12-09T07:40:43.335Z"
+    },
+    {
+      "templateId": "template-20261229075042-c28e86aa",
+      "name": "梳妆台",
+      "categoryPath": [
+        "住宅家具",
+        "桌子/案/台",
+        "梳妆台/桌"
+      ],
+      "file": "template-20261229075042-c28e86aa.json",
+      "updatedAt": "2026-12-29T07:55:22.648Z"
     },
     {
       "templateId": "template-20261221105510-c1da9109",
